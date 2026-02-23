@@ -1,6 +1,6 @@
 # 🌐 Community Complaint System – Smart India Hackathon + Admin Dashboard
 
-[![License](https://img.shields.io/badge/License-MIT-green)](https://github.com/joyswapnilrajparadeshi-cmd/community-complaint-system/blob/main/LICENSE)
+
 [![GitHub stars](https://img.shields.io/github/stars/joyswapnilrajparadeshi-cmd/community-complaint-system)](https://github.com/joyswapnilrajparadeshi-cmd/community-complaint-system/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/joyswapnilrajparadeshi-cmd/community-complaint-system)](https://github.com/joyswapnilrajparadeshi-cmd/community-complaint-system/network)
 [![Language](https://img.shields.io/github/languages/top/joyswapnilrajparadeshi-cmd/community-complaint-system)](https://github.com/joyswapnilrajparadeshi-cmd/community-complaint-system)
