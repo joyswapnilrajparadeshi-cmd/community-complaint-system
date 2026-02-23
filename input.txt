@@ -1,0 +1,2 @@
+1. change the date selector font in new_complaint.php
+2. make sure there should be placeholders in the profile page
